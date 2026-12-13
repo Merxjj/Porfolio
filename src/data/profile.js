@@ -59,7 +59,8 @@ export const achievements = [
     id: 'tcs-nqt',
     title:
       'Scored 100% (600/600) in the Java Programming Hands-On Assessment and 76.67% overall in TCS iON NQT-IT.',
-    category: 'Sep 2026'
+    category: 'Sep 2026',
+    image: '/certificates/tcs-nqt-it.jpg'
   },
   {
     id: 'coding-problems',
@@ -78,50 +79,58 @@ export const certifications = [
     id: 'nptel-privacy-security',
     title: 'Privacy and Security in Online Social Media (Elite, 81%)',
     issuer: 'NPTEL · IIIT Hyderabad',
-    year: 'Oct 2026'
+    year: 'Oct 2026',
+    image: '/certificates/nptel-privacy-security.jpg'
   },
   {
     id: 'nptel-social-networks',
     title: 'Social Networks (Elite, 81%)',
     issuer: 'NPTEL · IIT Madras',
-    year: 'Oct 2026'
+    year: 'Oct 2026',
+    image: '/certificates/nptel-social-networks.jpg'
   },
   {
     id: 'pw-data-analytics',
     title: 'Basics of Data Analytics',
     issuer: 'Physics Wallah & Microsoft',
-    year: 'Apr 2026'
+    year: 'Apr 2026',
+    image: '/certificates/pw-data-analytics.jpg'
   },
   {
     id: 'dsa-java',
     title: 'Data Structures & Algorithms (Java)',
     issuer: 'Apna College',
     year: 'Jan 2025',
+    image: '/certificates/apna-dsa-java.jpg',
     url: 'https://drive.google.com/file/d/1D-JPzsNN6yL4dnzcDYR1TUVbHcUeP45e/view?usp=drive_link'
   },
   {
     id: 'iot-201',
     title: 'Internet of Things 201',
     issuer: 'Infosys Springboard',
-    year: 'Nov 2024'
+    year: 'Nov 2024',
+    image: '/certificates/infosys-iot.jpg'
   },
   {
     id: 'db-sql',
     title: 'Database & SQL',
     issuer: 'Infosys Springboard',
     year: 'Nov 2024',
+    image: '/certificates/infosys-db-sql.jpg',
     url: 'https://drive.google.com/file/d/11quLjojywsd5z_pvZ7id6CnIQ8CfZ_Ce/view?usp=drive_link'
   },
   {
     id: 'python-fundamentals',
     title: 'Python Fundamentals',
     issuer: 'Infosys Springboard',
-    year: 'Jul 2024'
+    year: 'Jul 2024',
+    image: '/certificates/infosys-python.jpg'
   },
   {
     id: 'programming-c',
     title: 'Programming in C',
     issuer: 'Infosys Springboard',
-    year: 'Jul 2024'
+    year: 'Jul 2024',
+    image: '/certificates/infosys-c.jpg'
   }
 ];
