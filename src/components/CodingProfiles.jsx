@@ -95,7 +95,21 @@ export default function CodingProfiles() {
                         <div className="achievement-title">{cert.title}</div>
                         <div className="achievement-category">{cert.issuer}</div>
                       </div>
-                      <div className="timeline-meta">{cert.year}</div>
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+                        <div className="timeline-meta">{cert.year}</div>
+                        {cert.url && (
+                          <a
+                            href={cert.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="btn btn-secondary btn-sm"
+                            aria-label={`Verify ${cert.title} certificate`}
+                          >
+                            <span>Verify</span>
+                            <ExternalLink size={13} aria-hidden="true" />
+                          </a>
+                        )}
+                      </div>
                     </div>
                   </div>
                 </article>

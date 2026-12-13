@@ -77,12 +77,14 @@ export const certifications = [
     id: 'dsa-java',
     title: 'Data Structures & Algorithms (Java)',
     issuer: 'Apna College',
-    year: 'Jan 2025'
+    year: 'Jan 2025',
+    url: 'https://drive.google.com/file/d/1D-JPzsNN6yL4dnzcDYR1TUVbHcUeP45e/view?usp=drive_link'
   },
   {
     id: 'db-sql',
     title: 'Database & SQL',
     issuer: 'Infosys Springboard',
-    year: 'Nov 2024'
+    year: 'Nov 2024',
+    url: 'https://drive.google.com/file/d/11quLjojywsd5z_pvZ7id6CnIQ8CfZ_Ce/view?usp=drive_link'
   }
 ];
