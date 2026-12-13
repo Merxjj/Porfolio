@@ -101,8 +101,7 @@ export const certifications = [
     title: 'Data Structures & Algorithms (Java)',
     issuer: 'Apna College',
     year: 'Jan 2025',
-    image: '/certificates/apna-dsa-java.jpg',
-    url: 'https://drive.google.com/file/d/1D-JPzsNN6yL4dnzcDYR1TUVbHcUeP45e/view?usp=drive_link'
+    image: '/certificates/apna-dsa-java.jpg'
   },
   {
     id: 'iot-201',
@@ -116,8 +115,7 @@ export const certifications = [
     title: 'Database & SQL',
     issuer: 'Infosys Springboard',
     year: 'Nov 2024',
-    image: '/certificates/infosys-db-sql.jpg',
-    url: 'https://drive.google.com/file/d/11quLjojywsd5z_pvZ7id6CnIQ8CfZ_Ce/view?usp=drive_link'
+    image: '/certificates/infosys-db-sql.jpg'
   },
   {
     id: 'python-fundamentals',
