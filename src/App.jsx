@@ -19,11 +19,11 @@ export default function App() {
       <Navbar />
       <main id="main-content">
         <Hero />
+        <Experience />
         <SystemFocus />
         <About />
         <Skills />
         <Projects />
-        <Experience />
         <Education />
         <CodingProfiles />
         <Contact />
