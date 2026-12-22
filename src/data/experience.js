@@ -1,5 +1,17 @@
 export const experiences = [
   {
+    id: 'xlms-web-dev',
+    company: 'XL Management Services (XLMS)',
+    position: 'Web Developer Trainee (Internship)',
+    duration: 'Starting Dec 28, 2026 · 3 Months',
+    location: 'Remote',
+    responsibilities: [
+      'Selected for a 3-month remote Web Developer Trainee internship.',
+      'Working on web application development while reporting to the Manager and Founder & CEO.'
+    ],
+    technologies: []
+  },
+  {
     id: 'aicte-eduskills',
     company: 'AICTE–EduSkills Virtual Internship',
     position: 'MERN Full Stack Development Intern',
