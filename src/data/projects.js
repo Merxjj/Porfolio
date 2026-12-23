@@ -3,8 +3,8 @@
 
 export const projects = [
   {
-    id: 'claimit',
-    title: 'ClaimIt',
+    id: 'recalimo',
+    title: 'Recalimo',
     category: 'Lost and Found Platform',
     shortDescription:
       'A web application that helps users report lost and found items, discover matching listings and manage claims.',
