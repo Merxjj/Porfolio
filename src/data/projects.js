@@ -9,8 +9,8 @@ export const projects = [
     shortDescription:
       'A web application that helps users report lost and found items, discover matching listings and manage claims.',
     technologies: ['Node.js', 'Express.js', 'MongoDB', 'JavaScript', 'HTML/CSS'],
-    githubUrl: null,
-    demoUrl: null,
+    githubUrl: 'https://github.com/Merxjj/Recalimo',
+    demoUrl: 'https://recalimo-5iw5-psi.vercel.app/',
     details: {
       problem:
         'On university campuses and shared spaces, lost items are usually reported across scattered chat groups or notice boards, making it difficult for owners to verify and recover their belongings.',
